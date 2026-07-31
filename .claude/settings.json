@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mpremote connect /dev/ttyACM0 fs ls *)",
+      "Bash(/home/meb01/GitRepos/badge-2024-software/micropython/tools/mpremote/mpremote.py connect /dev/ttyACM0 fs ls *)",
+      "Bash(lsusb)"
+    ]
+  }
+}
